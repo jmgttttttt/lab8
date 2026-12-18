@@ -8,7 +8,7 @@ char before(char x){
         return x - 1;}
     else {
         return '0';}
-    }
+}
     
 
 int main(){
